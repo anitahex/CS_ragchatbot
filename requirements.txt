@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-huggingface
+langchain-qdrant
+qdrant-client
+sentence-transformers
+psycopg2-binary
+sqlalchemy
+pydantic
+python-dotenv
+pandas
+pypdf
+requests
