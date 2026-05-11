@@ -19,3 +19,4 @@ env/
 # Ignore log files
 *.log
 *leads.csv
+.env
