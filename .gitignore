@@ -1,0 +1,21 @@
+# Ignore environment variables / secrets
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore the virtual environment folder
+.venv/
+venv/
+env/
+
+# Ignore IDE settings (optional)
+.vscode/
+.idea/
+
+# Ignore log files
+*.log
+*leads.csv
